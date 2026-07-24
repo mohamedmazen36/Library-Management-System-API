@@ -1,0 +1,12 @@
+F:\ProjectLibraryApi\LibraryAPIDataAccessLayer\bin\Debug\net8.0\LibraryAPIDataAccessLayer.deps.json
+F:\ProjectLibraryApi\LibraryAPIDataAccessLayer\bin\Debug\net8.0\LibraryAPIDataAccessLayer.dll
+F:\ProjectLibraryApi\LibraryAPIDataAccessLayer\bin\Debug\net8.0\LibraryAPIDataAccessLayer.pdb
+F:\ProjectLibraryApi\LibraryAPIDataAccessLayer\obj\Debug\net8.0\LibraryAPIDataAccessLayer.csproj.AssemblyReference.cache
+F:\ProjectLibraryApi\LibraryAPIDataAccessLayer\obj\Debug\net8.0\LibraryAPIDataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+F:\ProjectLibraryApi\LibraryAPIDataAccessLayer\obj\Debug\net8.0\LibraryAPIDataAccessLayer.AssemblyInfoInputs.cache
+F:\ProjectLibraryApi\LibraryAPIDataAccessLayer\obj\Debug\net8.0\LibraryAPIDataAccessLayer.AssemblyInfo.cs
+F:\ProjectLibraryApi\LibraryAPIDataAccessLayer\obj\Debug\net8.0\LibraryAPIDataAccessLayer.csproj.CoreCompileInputs.cache
+F:\ProjectLibraryApi\LibraryAPIDataAccessLayer\obj\Debug\net8.0\LibraryAPIDataAccessLayer.dll
+F:\ProjectLibraryApi\LibraryAPIDataAccessLayer\obj\Debug\net8.0\refint\LibraryAPIDataAccessLayer.dll
+F:\ProjectLibraryApi\LibraryAPIDataAccessLayer\obj\Debug\net8.0\LibraryAPIDataAccessLayer.pdb
+F:\ProjectLibraryApi\LibraryAPIDataAccessLayer\obj\Debug\net8.0\ref\LibraryAPIDataAccessLayer.dll

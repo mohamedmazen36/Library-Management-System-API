@@ -1,0 +1,15 @@
+F:\ProjectLibraryApi\LibraryAPIBusinessLayer\bin\Debug\net8.0\LibraryAPIBusinessLayer.deps.json
+F:\ProjectLibraryApi\LibraryAPIBusinessLayer\bin\Debug\net8.0\LibraryAPIBusinessLayer.dll
+F:\ProjectLibraryApi\LibraryAPIBusinessLayer\bin\Debug\net8.0\LibraryAPIBusinessLayer.pdb
+F:\ProjectLibraryApi\LibraryAPIBusinessLayer\bin\Debug\net8.0\LibraryAPIDataAccessLayer.dll
+F:\ProjectLibraryApi\LibraryAPIBusinessLayer\bin\Debug\net8.0\LibraryAPIDataAccessLayer.pdb
+F:\ProjectLibraryApi\LibraryAPIBusinessLayer\obj\Debug\net8.0\LibraryAPIBusinessLayer.csproj.AssemblyReference.cache
+F:\ProjectLibraryApi\LibraryAPIBusinessLayer\obj\Debug\net8.0\LibraryAPIBusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+F:\ProjectLibraryApi\LibraryAPIBusinessLayer\obj\Debug\net8.0\LibraryAPIBusinessLayer.AssemblyInfoInputs.cache
+F:\ProjectLibraryApi\LibraryAPIBusinessLayer\obj\Debug\net8.0\LibraryAPIBusinessLayer.AssemblyInfo.cs
+F:\ProjectLibraryApi\LibraryAPIBusinessLayer\obj\Debug\net8.0\LibraryAPIBusinessLayer.csproj.CoreCompileInputs.cache
+F:\ProjectLibraryApi\LibraryAPIBusinessLayer\obj\Debug\net8.0\LibraryA.059238EA.Up2Date
+F:\ProjectLibraryApi\LibraryAPIBusinessLayer\obj\Debug\net8.0\LibraryAPIBusinessLayer.dll
+F:\ProjectLibraryApi\LibraryAPIBusinessLayer\obj\Debug\net8.0\refint\LibraryAPIBusinessLayer.dll
+F:\ProjectLibraryApi\LibraryAPIBusinessLayer\obj\Debug\net8.0\LibraryAPIBusinessLayer.pdb
+F:\ProjectLibraryApi\LibraryAPIBusinessLayer\obj\Debug\net8.0\ref\LibraryAPIBusinessLayer.dll
